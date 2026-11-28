@@ -17708,3 +17708,11 @@
 0|171.253.90.204|1093|9468|grok
 20|171.253.90.204|1100|2064|google
 60|5.252.155.29|1080|6121|openai,grok,google
+122|27.69.71.254|1033|1378|anthropic,google,openai
+80|109.71.240.57|1080|2813|openai,grok,anthropic,google
+20|103.17.215.9|20021|5696|openai
+40|171.253.91.148|1093|3140|google,openai
+119|158.101.152.7|7890|1404|anthropic,openai,grok
+0|138.124.74.22|1080|12815|anthropic,google
+141|27.69.70.18|1073|1386|anthropic,google,grok,openai
+80|45.74.31.46|41238|3796|anthropic,openai,google,grok
