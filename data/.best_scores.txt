@@ -17716,3 +17716,5 @@
 0|138.124.74.22|1080|12815|anthropic,google
 141|27.69.70.18|1073|1386|anthropic,google,grok,openai
 80|45.74.31.46|41238|3796|anthropic,openai,google,grok
+74|27.69.71.254|1036|1860|anthropic,google,openai
+40|45.13.234.179|10808|5807|anthropic,grok
