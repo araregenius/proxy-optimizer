@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T00:34:15Z",
-  "total_pool": 6172,
-  "tested_this_run": 48,
-  "total_tested": 103806,
+  "updated_at": "2026-11-30T09:14:24Z",
+  "total_pool": 6197,
+  "tested_this_run": 84,
+  "total_tested": 103890,
   "top_proxies": [
     {
       "ip": "8.221.116.96",
@@ -86,6 +86,30 @@
         "anthropic"
       ],
       "latency_min": 284,
+      "score": 251
+    },
+    {
+      "ip": "104.222.245.104",
+      "port": 20000,
+      "capabilities": [
+        "anthropic",
+        "google",
+        "grok",
+        "openai"
+      ],
+      "latency_min": 289,
+      "score": 251
+    },
+    {
+      "ip": "104.222.242.132",
+      "port": 20000,
+      "capabilities": [
+        "anthropic",
+        "google",
+        "grok",
+        "openai"
+      ],
+      "latency_min": 285,
       "score": 251
     },
     {
@@ -219,30 +243,6 @@
       ],
       "latency_min": 524,
       "score": 227
-    },
-    {
-      "ip": "207.244.233.148",
-      "port": 10808,
-      "capabilities": [
-        "anthropic",
-        "google",
-        "openai",
-        "grok"
-      ],
-      "latency_min": 535,
-      "score": 226
-    },
-    {
-      "ip": "208.73.204.94",
-      "port": 1084,
-      "capabilities": [
-        "google",
-        "anthropic",
-        "openai",
-        "grok"
-      ],
-      "latency_min": 538,
-      "score": 226
     }
   ]
 }
