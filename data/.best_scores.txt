@@ -17809,3 +17809,4 @@
 80|116.104.52.59|1055|2686|google,grok,openai,anthropic
 80|177.3.207.6|80|4181|anthropic,openai,grok,google
 0|95.56.242.36|1080|9324|grok
+0|104.234.138.14|8443|22870|google,anthropic,openai,grok
