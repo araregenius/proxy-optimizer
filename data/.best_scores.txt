@@ -17850,8 +17850,13 @@
 20|202.70.156.235|1080|3316|anthropic
 20|14.176.184.203|1080|8846|google
 80|69.87.200.101|20167|2485|anthropic,openai,grok,google
-252|45.77.108.57|1080|277|openai,anthropic,grok,google
 220|69.87.200.101|20000|398|anthropic,grok,openai
 60|104.249.159.230|10808|2098|openai,grok,google
 60|171.253.93.127|1076|6980|anthropic,grok,openai
 20|31.130.204.250|10808|5913|google
+204|104.222.245.104|20118|355|anthropic,grok
+223|104.222.242.132|20106|368|google,grok,openai
+221|66.252.54.34|1080|584|google,anthropic,openai,grok
+112|185.190.58.203|1080|1474|google,anthropic,grok
+80|130.94.58.104|1080|2624|anthropic,google,grok,openai
+0|5.167.38.87|5555|9952|anthropic,google,openai,grok
