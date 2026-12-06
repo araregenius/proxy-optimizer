@@ -17860,7 +17860,9 @@
 112|185.190.58.203|1080|1474|google,anthropic,grok
 80|130.94.58.104|1080|2624|anthropic,google,grok,openai
 0|5.167.38.87|5555|9952|anthropic,google,openai,grok
-235|69.87.200.101|20202|447|google,anthropic,openai,grok
-236|104.222.245.104|20167|435|anthropic,google,openai,grok
-237|104.222.242.132|20118|428|google,anthropic,openai,grok
 0|177.68.149.141|1080|12206|openai
+77|104.222.245.104|20167|1424|grok
+101|69.87.200.101|20202|1381|anthropic,grok
+117|104.222.242.132|20118|1423|openai,grok,google
+239|104.222.242.132|20025|406|anthropic,grok,google,openai
+20|139.100.18.39|1080|8621|grok
