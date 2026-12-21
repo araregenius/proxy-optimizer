@@ -1,10 +1,10 @@
 # Verified SOCKS5 Proxies
-> Updated: 2026-12-21T17:03:35Z
+> Updated: 2026-12-21T23:43:20Z
 
 ## Stats
-- Pool size: 7598
-- Tested this run: 43
-- Total tested all runs: 107915
+- Pool size: 7647
+- Tested this run: 49
+- Total tested all runs: 107964
 - In TOP 20: 20
 
 ## Subscribe
