@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T10:42:57Z",
-  "total_pool": 7852,
-  "tested_this_run": 19,
-  "total_tested": 109085,
+  "updated_at": "2026-12-26T16:42:52Z",
+  "total_pool": 7880,
+  "tested_this_run": 42,
+  "total_tested": 109126,
   "top_proxies": [
     {
       "ip": "8.221.116.96",
@@ -234,14 +234,14 @@
     },
     {
       "ip": "172.245.21.34",
-      "port": 37621,
+      "port": 44153,
       "capabilities": [
+        "grok",
         "anthropic",
         "google",
-        "grok",
         "openai"
       ],
-      "latency_min": 524,
+      "latency_min": 528,
       "score": 227
     }
   ]

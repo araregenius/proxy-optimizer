@@ -17,4 +17,4 @@ socks5h://44.213.114.86:5555  # score:229 latency:506ms caps:[google,anthropic,o
 socks5h://44.239.203.231:1080  # score:228 latency:513ms caps:[anthropic,google,openai,grok]
 socks5h://172.245.21.34:44233  # score:228 latency:520ms caps:[anthropic,grok,google,openai]
 socks5h://216.126.237.26:1080  # score:227 latency:524ms caps:[anthropic,grok,google,openai]
-socks5h://172.245.21.34:37621  # score:227 latency:524ms caps:[anthropic,google,grok,openai]
+socks5h://172.245.21.34:44153  # score:227 latency:528ms caps:[grok,anthropic,google,openai]
