@@ -19266,3 +19266,6 @@
 20|123.253.63.185|1258|6797|google
 80|171.253.94.71|1090|2651|anthropic,google,grok,openai
 80|154.94.235.84|1081|6346|anthropic,openai,grok,google
+40|172.238.103.219|1080|4070|anthropic,grok
+74|193.33.157.5|1080|1652|openai,anthropic
+0|83.97.79.114|8443|10047|openai,anthropic,grok,google
