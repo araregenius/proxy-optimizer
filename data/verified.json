@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T16:35:25Z",
-  "total_pool": 8087,
-  "tested_this_run": 17,
-  "total_tested": 109419,
+  "updated_at": "2026-12-31T22:24:49Z",
+  "total_pool": 8090,
+  "tested_this_run": 5,
+  "total_tested": 109424,
   "top_proxies": [
     {
       "ip": "8.221.116.96",
